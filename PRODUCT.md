@@ -54,7 +54,7 @@ A single engineer's own record of their AI/ML/data work, made distinct by a visu
 - **Email:** supravadutta.official23+portfolio@gmail.com (site address since 2026-10-22, set by Suprava; Gmail plus-alias, differs from the resume address)
 - **GitHub:** https://github.com/sDaCoder
 - **LinkedIn:** https://www.linkedin.com/in/suprava-dutta-sda-e23
-- **Instagram:** https://www.instagram.com/sda.e23/ (@sda.e23, public; added by Suprava 2026-10-22, not on the resume)
+- **Instagram:** https://www.instagram.com/the.zealous.neel/ (@the.zealous.neel, public; updated by Suprava 2026-12-21, replacing @sda.e23; not on the resume)
 - **Discord:** @sda_e2023 (username sda_e2023; added by Suprava 2026-10-22, not on the resume; no profile URL without the numeric user ID, so the site copies the username)
 - **LeetCode:** https://leetcode.com/u/sda_e23/ (profile link only; Suprava asked on 2026-11-18 not to show the solved-problem count anywhere on the site)
 - **Phone:** it's on the resume, but **keep it off the site** unless the user asks for it.
