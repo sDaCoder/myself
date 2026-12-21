@@ -57,11 +57,13 @@ const paneText = 'm-0 text-[15.5px] leading-[1.4] font-medium stage:text-[17px]'
 
 	<!-- shown only while the portrait waits in shadow: arrives after the hero settles, fades as --reveal rises (global.css, stage.ts) -->
 	<div
-		class="scroll-hint lg pointer-events-none absolute bottom-[max(24px,env(safe-area-inset-bottom))] left-1/2 z-[5] hidden -translate-x-1/2 items-center gap-2 rounded-full bg-[linear-gradient(180deg,rgb(28_18_10/.42),rgb(28_18_10/.30))] py-2 pr-3.5 pl-4 text-[13px] font-semibold tracking-[.02em] whitespace-nowrap text-ivory-muted stage:bottom-8"
+		class="scroll-hint pointer-events-none absolute bottom-[max(24px,env(safe-area-inset-bottom))] left-1/2 z-[5] hidden -translate-x-1/2 flex-col items-center gap-2.5 stage:bottom-8"
 		aria-hidden="true"
 	>
-		Scroll to reveal
-		<Icon name="chevron-down" class="scroll-hint-chevron size-4 text-marigold" />
+		<span class="text-[13px] font-semibold tracking-[.02em] whitespace-nowrap text-ivory-muted [text-shadow:0_1px_12px_rgb(11_8_6/.8)]">Scroll to reveal</span>
+		<span class="lg grid size-10 place-items-center rounded-full bg-[linear-gradient(180deg,rgb(28_18_10/.42),rgb(28_18_10/.30))]">
+			<Icon name="chevron-down" class="scroll-hint-chevron size-[18px] text-marigold" />
+		</span>
 	</div>
 
 	<div
