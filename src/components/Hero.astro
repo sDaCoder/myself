@@ -1,6 +1,7 @@
 ---
 import { Picture } from 'astro:assets';
 import portrait from '../assets/suprava-portrait.png';
+import Icon from './Icon.astro';
 
 const pane =
 	'lg arrive-pane absolute z-[4] rounded-pane-sm bg-[linear-gradient(180deg,rgb(28_18_10/.42),rgb(28_18_10/.30))] px-4 py-3.5 stage:w-[min(310px,26vw)] stage:rounded-pane stage:px-[22px] stage:py-5';
@@ -52,6 +53,15 @@ const paneText = 'm-0 text-[15.5px] leading-[1.4] font-medium stage:text-[17px]'
 			AI Development Intern at <a class="font-bold no-underline" href="https://remoteprogrammer.com/" target="_blank" rel="noopener">Remote Programmer Private Limited</a>, building a multi-agent assistant for a U.S. client.
 		</p>
 		<span class="mt-2.5 block font-mono text-[12.5px] text-ivory-muted">JUN – SEP 2026</span>
+	</div>
+
+	<!-- shown only while the portrait waits in shadow: arrives after the hero settles, fades as --reveal rises (global.css, stage.ts) -->
+	<div
+		class="scroll-hint lg pointer-events-none absolute bottom-[max(24px,env(safe-area-inset-bottom))] left-1/2 z-[5] hidden -translate-x-1/2 items-center gap-2 rounded-full bg-[linear-gradient(180deg,rgb(28_18_10/.42),rgb(28_18_10/.30))] py-2 pr-3.5 pl-4 text-[13px] font-semibold tracking-[.02em] whitespace-nowrap text-ivory-muted stage:bottom-8"
+		aria-hidden="true"
+	>
+		Scroll to reveal
+		<Icon name="chevron-down" class="scroll-hint-chevron size-4 text-marigold" />
 	</div>
 
 	<div

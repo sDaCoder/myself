@@ -147,6 +147,7 @@
 		const p = Math.min(1, Math.max(0, scrollY / span));
 		track.style.setProperty('--reveal', (1 - (1 - p) ** 2).toFixed(3));
 		if (p === 1) {
+			track.classList.add('revealed');
 			removeEventListener('scroll', onScroll);
 			removeEventListener('resize', measure);
 		}
